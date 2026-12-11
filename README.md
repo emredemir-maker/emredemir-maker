@@ -1,77 +1,29 @@
 # Emre Demir
 
-![CPO](https://img.shields.io/badge/CPO-Infoset-111827?style=for-the-badge)
-![AI Products](https://img.shields.io/badge/AI%20Products-CRM%20%26%20CX-0f766e?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Omnichannel%20Customer%20Operations-2563eb?style=for-the-badge)
+**Product leader · AI products, CRM & customer experience · Independent game prototyping**
 
-> CPO @ Infoset | AI Products | CRM | Omnichannel CX | Customer Operations
+I build products around real workflows. My background spans CRM, omnichannel customer operations and product leadership. My independent projects explore the same questions in other domains: what users need to do, where they get stuck and how to make the next step clearer.
 
-I build AI-powered CRM and omnichannel CX products that turn customer interactions into clearer decisions, safer operations, and better user experiences.
+## AI, CRM & Customer Experience
 
-My focus is not AI for automation alone. I am interested in product systems where AI improves decision quality, reduces operational friction, and keeps human judgment at the center.
+- [CX case study](https://github.com/emredemir-maker/ai-product-case-studies/blob/main/cx-inn.md) — Using customer interactions to surface recurring friction and churn signals for human review.
+- [QA case study](https://github.com/emredemir-maker/ai-product-case-studies/blob/main/qa-inn.md) — An evidence-led workflow for testing, triaging and reviewing software quality findings.
+- [AI Product Case Studies](https://github.com/emredemir-maker/ai-product-case-studies) — The full index of public write-ups, including scope, decisions and lessons from selected projects.
 
----
+## Workflow Tools & Prototypes
 
-## Product Focus
+- [Think-Inn Ecosystem](https://github.com/emredemir-maker/Think-Inn-Ecosystem) — Idea intake, research and product opportunity prioritisation.
+- [TalentFlow](https://github.com/emredemir-maker/TalentFlow) — Candidate workflows and structured evaluation with human review.
+- [Derm-Ai V1](https://github.com/emredemir-maker/Derm-Ai-V1) — A mobile UX prototype exploring visual input in a sensitive domain.
 
-| Area | What I Care About |
-|---|---|
-| AI products | Turning model capabilities into usable, safe, and measurable product experiences |
-| CRM & CX | Connecting customer signals across channels, teams, and workflows |
-| Omnichannel operations | Designing products that help support and operations teams act with more context |
-| Decision support | Building systems that make decisions faster, clearer, and more reliable |
-| Human-in-the-loop design | Keeping control, accountability, and judgment in the right place |
+## Independent Game Prototypes
 
----
+- **Big Haul** — A Unity logistics management prototype exploring first-session guidance, fleet visibility and save-and-resume.
+- **Paket Yolda** — An urban delivery prototype exploring the trade-off between routes, vehicle costs and shift earnings, with local and account-based saves.
+- **Büyülü Labirent** — A maze prototype exploring level progression, navigation cues and a mobile HUD.
 
-## Selected Public Work
+These are experimental projects. The game repositories are private; I share selected demos or product write-ups rather than source code.
 
-| Project | Product Angle | What It Shows |
-|---|---|---|
-| [AI Product Case Studies](https://github.com/emredemir-maker/ai-product-case-studies) | Public product case studies | Lessons from private AI product work without exposing code, customer data, or internal business logic |
-| [Think-Inn Ecosystem](https://github.com/emredemir-maker/Think-Inn-Ecosystem) | AI-supported innovation platform | Idea capture, research matching, product opportunity mapping, AI-assisted prioritization |
-| [TalentFlow](https://github.com/emredemir-maker/TalentFlow) | AI-supported recruitment operations | Candidate workflows, structured evaluation, human-in-the-loop decision support |
-| [Derm-Ai V1](https://github.com/emredemir-maker/Derm-Ai-V1) | Sensitive-domain AI UX prototype | Visual input handling, responsible AI framing, safety-first mobile product thinking |
+## Connect
 
----
-
-## How I Think About AI Products
-
-```mermaid
-flowchart LR
-    A[Customer or user signal] --> B[Structured product workflow]
-    B --> C[AI-supported analysis]
-    C --> D[Human review and judgment]
-    D --> E[Better decision]
-    E --> F[Improved customer or user experience]
-```
-
-AI does not create a good experience by itself.
-
-The real product value starts when AI helps the right person make a better decision at the right moment, with enough context, control, and trust.
-
----
-
-## Private Product Work
-
-Some of my most valuable work is in private repositories connected to real product, customer experience, chatbot, QA, verification, internal assistant, and customer operations systems.
-
-I share selected learnings from these projects as public product case studies without exposing private code, customer data, or internal business logic.
-
-Current public case study:
-
-- [QA-Inn: AI-supported QA testing console](https://github.com/emredemir-maker/ai-product-case-studies/blob/main/qa-inn.md)
-
----
-
-## Current Direction
-
-I am focused on building AI-supported products where the goal is not just automation, but better decisions.
-
-This includes:
-
-- AI-powered CRM and omnichannel CX products,
-- customer operations workflows,
-- AI assistant systems for internal teams,
-- quality, verification, and trust layers,
-- product systems that turn scattered signals into actionable decisions.
+[LinkedIn](https://www.linkedin.com/in/emre-demir-77b2a2146/)
