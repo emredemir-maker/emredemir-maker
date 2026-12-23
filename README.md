@@ -18,6 +18,7 @@ I build products around real workflows. My background spans CRM, omnichannel cus
 
 ## Independent Game Prototypes
 
+- **Egg Delivery** (pre-release prototype) — A Three.js / Rapier3D physics-based delivery game exploring a three-mission progression, increasingly unstable cargo loads, and player feedback. AI-assisted development, with product decisions and iteration guided by recorded playthroughs and physics test evidence.
 - **Big Haul** — A Unity logistics management prototype exploring first-session guidance, fleet visibility and save-and-resume.
 - **Paket Yolda** — An urban delivery prototype exploring the trade-off between routes, vehicle costs and shift earnings, with local and account-based saves.
 - **Büyülü Labirent** — A maze prototype exploring level progression, navigation cues and a mobile HUD.
